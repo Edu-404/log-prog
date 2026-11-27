@@ -41,7 +41,12 @@ PROBLEMA REAL DO CLIENTE (4H DE MODELAGEM)
 
 3. Requisitos não funcionais (3 RNFs):
 
-    - O sistema deve
+
+    - O sistema deve ser multiplataforma
+
+    - O sistema de funcionar 24h
+
+    - Prontuário só vísivel ao médico logado
 
 	- O sistema deve conter ar-condicionado nas salas de espera e dentro da sala de consulta
 	
@@ -53,6 +58,8 @@ PROBLEMA REAL DO CLIENTE (4H DE MODELAGEM)
 4. Regras de negócio (4 RNs):
 
     - O paciênte não pode ter faltado 3+ agendamentos
+
+
 
     - O paciênte obrigatoriamente deve ter um convênio regular
 
