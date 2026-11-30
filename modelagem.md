@@ -8,9 +8,13 @@ PROBLEMA REAL DO CLIENTE (4H DE MODELAGEM)
 1. Stakeholders e Perguntas:
 
     Stakeholders:
-    
-        - Paciente (ator primpario)
-        - Recepicionista e médico (atores secundários)
+		- Dono da Clínica
+        - Cliente (ator primpario)
+        - Recepicionista e Médico (atores secundários)
+			Perguntas: 
+				"Qual a principal dor do atendimento atualmente?"
+				"O médico deve fazer o registro no sistema ou você quer um sistema para o médico fazer consulta?"
+				"Você deseja que os lembretes sejam enviados de mais alguma forma além do whatsapp e e-mail?"
         - Desenvolvedores
 
     Perguntas abertas:
@@ -28,9 +32,15 @@ PROBLEMA REAL DO CLIENTE (4H DE MODELAGEM)
 
 2. Requisitos funcionais (5 RFs):
 
-	- O sistema deve agendar consultas
+	- O sistema deve permitir que o paciente faça agendamentos de consultas
 	
-	- O sistema deve validar o convênio do paciente
+	- O sistema deve permitir que seja feita a validação da carteirinha de convênios.
+
+	- O sistema deve permitir que o médico insira dados da consulta no sistema de atendimento.
+
+	- O sistema deve permitir que sejam criados e enviados lembretes para os pacientes
+
+	- O sistema deve permitir que o paciente remarque as consultas
 
 	- O sistema deve oferecer opções de horários disponíveis para o paciente escolher
 	
@@ -41,29 +51,28 @@ PROBLEMA REAL DO CLIENTE (4H DE MODELAGEM)
 
 3. Requisitos não funcionais (3 RNFs):
 
-
     - O sistema deve ser multiplataforma
 
-    - O sistema de funcionar 24h
+	- O sistema deve proteger os dados dos pacientes de acordo com a LGPD
+
+	- O sistema deve ter botões criados com texto legível pensando em acessibilidade
+
+    - O sistema deve funcionar 24h
 
     - Prontuário só vísivel ao médico logado
-
-	- O sistema deve conter ar-condicionado nas salas de espera e dentro da sala de consulta
-	
-	- O sistema deve proteger os dados do paciente
-	
-	- O sistema deve oferecer infraestrutura e insumos adequados
 
 
 4. Regras de negócio (4 RNs):
 
-    - O paciênte não pode ter faltado 3+ agendamentos
+	- RN01 - Não deve haver horários de agendamentos duplicados para a mesma localidade ou para o mesmo médico ou para o mesmo paciente.
 
+	- RN02 - Os horários dos agendamentos devem estar dentro do horário de funcionamento da clínica.
 
+	- RN03 - Os lembretes automáticos sobre o agendamento devem ser enviados via e-mail/WhatsApp
 
-    - O paciênte obrigatoriamente deve ter um convênio regular
+	- RN04 - O tempo limite de atraso para o atendimento por parte do paciente deve ser no máximo de 15 minutos.
 
-	- Não pode haver horários de consulta duplicados
+    - RN05 - O paciênte não pode ter faltado 3+ agendamentos
 
 
 ETAPA 2 -
