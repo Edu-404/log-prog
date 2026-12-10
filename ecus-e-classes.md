@@ -3,14 +3,18 @@
     Ator Primário: Professor
     Ator Secundário: Coordenação acadêmica
 
-    Pré-requesito: Professor logado
+    Pré-requesito: 
+    1. Professor logado
+    2. Os laboratóris devem estar previamente cadastrados e ativos
 
     Fluxo Principal:
-        1. Professor consulta laboratórios
-        2. Sistema valida e mostra laboratórios disponíveis por data, turno e capacidade
-        3. Fim do caso de uso
+        1. Professor informa a data e o horário
+        2. Sistema valida a data, de acordo com a RN01 e o horário, de acordo com a RN02, e pergunta quantos alunos a turma tem.
+        3. O professor informa a capacidade mínima necessária de lotação do laboratório
+        4. O sistema valida a capacidade de acordo com a RN07, e exibe a lista de laboratórios disponíveis com local, capacidade máxima e recursos.
+        5. Fim do caso de uso
 
-    Pós-condição: Consulta realizada
+    Pós-condição: - (Não tem uma ação específica que mudou o sistema)
 
     Fluxo de exceção 1:
         Este fluxo se inicia no item 1 do fluxo principal quando não há salas disponíveis
