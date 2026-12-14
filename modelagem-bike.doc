@@ -1,0 +1,41 @@
+RN01: Renovações de livros só podem ser realizadas se não houver nenhuma reserva pendente do livro em que se pede a renovação.
+RN02: Renovações de livros só podem ser realizadas se o livro estiver dentro do prazo de devolução.
+
+## ECU01 - Renovar Empréstimo
+
+Ator primário: Aluno
+Ator secundário: -
+
+Pré-condição: 
+1. Aluno autenticado.
+2. Aluno deve ter no minimo 1 livro emprestado
+
+Pós-condição: 
+1. Empréstimo de livro renovado
+2. Prazo de devolução atualizado.
+
+Fluxo Principal: 
+
+1. Aluno seleciona um livro da sua lista de livros emprestados.
+2. Sistema valida e exibe detalhes do livro e opções adicinais, incluindo renovar empréstimo.
+3. Aluno seleciona renovar empréstimo.
+4. Sistema valida e consulta se não há reserva pendente do livro, e se a devolução do livro ainda está dentro do prazo.
+5. Sistema exibe mensagem de renovação bem sucedica e novo prazo de devolução
+6. Fim do caso de uso.
+
+Fluxo de exceção: 
+
+Este fluxo se inicia no item 4 do Fluxo Principal quando existe reserva pendente do livro.
+
+a. O sistema impede a renovação do livro de acordo com a RN01 e exibe um aviso dizendo que existe reserva pendente do livro
+b. Se o aluno cancelar a operação, fim do caso de uso
+c. Caso o aluno deseja selecionar outro livro para renovar o empréstimo, ir para o item 1 do fluxo principal
+
+Fluxo de exceção:
+
+Este fluxo se inicia no item 4 do Fluxo Principal quando o sistema identifica que o livro está fora do prazo de devolução.
+
+a. O sistema impede a renovação do livro de acordo com a RN02 e exibe um aviso dizendo que o livro está fora do prazo de devolução, e ainda solicita a devolução do livro.
+b. O sistema autaliza a situação do aluno para irregular, impendindo que ele realize a renovação de empréstimo que qualquer livro até que ele conclua a devolução de livros fora do prazo de devolução.
+c. O aluno cancela a operação
+d. Fim do caso de uso
